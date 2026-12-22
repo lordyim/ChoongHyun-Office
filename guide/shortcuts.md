@@ -14,7 +14,30 @@
 | Alt+T | 문단 모양 |
 | Ctrl+N 다음 T | 표 만들기 |
 | Alt+S · Alt+V | 저장 · 다른 이름으로 저장 |
-| Ctrl+Alt+A | 새 메모(한글식·워드식 같음 — 메모 창에서 Enter 는 줄바꿈, Ctrl+Enter 는 확인) |
+| Ctrl+↑ · Ctrl+↓ | 한 문단 위로 · 아래로(워드식도 같음) |
+| Alt+Home · Alt+End | 문단 처음 · 끝으로 |
+| Ctrl+PageUp · Ctrl+PageDown | 문서 처음 · 끝으로 |
+| Ctrl+Home · Ctrl+End | 화면 첫 줄 · 끝줄로(한글과 같음 — 워드식은 문서 처음 · 끝) |
+| Alt+PageUp · Alt+PageDown | 한 쪽 앞으로 · 뒤로 |
+| Alt+Shift+← · Alt+Shift+→ | 한 단어 왼쪽 · 오른쪽으로(고르지 않음) |
+| Ctrl+= · Ctrl+Shift+= | 이전 · 다음 커서 위치로(멀리 옮겨 가기 전 자리) |
+| Shift+Tab | 빠른 내어쓰기(둘째 줄부터 커서 자리에 맞춤) |
+| Ctrl+Alt+A | 위 첨자 → 아래 첨자 → 보통 차례로 |
+| Ctrl+- | 글자 스타일 해제(글자 모양을 문단 스타일대로) |
+| Ctrl+O | 문서 끼워 넣기(아직 없음 — 문서 열기는 Alt+O) |
+| F3 | 블록 설정 — 방향키로 넓히기, 두 번 낱말·세 번 문단·네 번 전체, Esc 풀기 |
+| Ctrl+1 ~ Ctrl+0 | 스타일 목록의 1~10번째 스타일 |
+| Ctrl+Shift+Insert · Ctrl+Shift+Delete | 문단 번호 · 글머리표 켜고 끄기(Ctrl+K 다음 N 은 번호 모양 고르기) |
+| Alt+Shift+W · N | 자간 넓게 · 좁게(1%씩) |
+| Alt+Shift+K · J | 장평 넓게 · 좁게(1%씩) |
+| Ctrl+F6 · Ctrl+F5 | 첫 줄 들여쓰기 · 내어쓰기 |
+| Ctrl+N 다음 H · P | 머리말 · 쪽 번호 매기기 |
+| Ctrl+G 다음 P · W · Q | 쪽 맞춤 · 폭 맞춤 · 100% |
+| 표 칸에서 Alt+Insert · Alt+Delete | 줄/칸 추가하기 · 지우기 |
+| Ctrl+F4 · Alt+X | 문서 닫기 · 끝 |
+| Shift+F10 | 빠른 메뉴(오른쪽 단추 메뉴) |
+
+새 메모는 한글식에서는 리본 「검토」의 **새 메모**로, 워드식에서는 Ctrl+Alt+A 로 넣습니다(메모 창에서 Enter 는 줄바꿈, Ctrl+Enter 는 확인).
 
 MS 워드에 익숙하면 워드 화면 아래 **「단축키: 한글식」** 을 한 번 눌러 **워드식** 으로 바꿉니다. 다시 누르면 돌아오고, 고른 것은 다음에 켤 때도 그대로입니다.
 
@@ -28,7 +51,7 @@ MS 워드에 익숙하면 워드 화면 아래 **「단축키: 한글식」** �
 
 | 키 | 하는 일 |
 |---|---|
-| Ctrl+O | 열기 |
+| Ctrl+O | 열기(워드 화면 한글식에서는 Alt+O — 한글처럼 Ctrl+O 는 문서 끼워 넣기 자리) |
 | Ctrl+S | 저장 |
 | Ctrl+Shift+S | 다른 이름으로 저장 |
 | Ctrl+P | 인쇄 |
